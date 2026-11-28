@@ -93,7 +93,7 @@ Handles the overall task management system.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/TaskTrack.git
+git clone https://github.com/Yug2828/TaskTrack.git
 ```
 
 ### 2. Navigate to the project directory
